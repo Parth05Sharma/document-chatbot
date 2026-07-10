@@ -5,3 +5,4 @@ langchain-core
 pypdf
 faiss-cpu
 langchain-groq
+sentence-transformers
